@@ -1,0 +1,73 @@
+
+/* KASIRKU COLOR PALETTE */
+
+/* Primary - Forest Green */
+.btn-primary {
+    background-color: #063b2b;
+    border-color: #063b2b;
+    color: #fff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #042e21;
+    border-color: #042e21;
+    color: #fff;
+}
+
+/* Secondary - Lime */
+.btn-secondary {
+    background-color: #a8ed00;
+    border-color: #a8ed00;
+    color: #173b20;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+    background-color: #96d500;
+    border-color: #96d500;
+    color: #173b20;
+}
+
+/* Light */
+.btn-light {
+    background-color: #f8faf9;
+    border-color: #e5e9e7;
+    color: #173b20;
+}
+
+/* Danger */
+.btn-danger {
+    background-color: #ef4444;
+    border-color: #ef4444;
+    color: #fff;
+}
+
+/* Warning */
+.btn-warning {
+    background-color: #f59e0b;
+    border-color: #f59e0b;
+    color: #fff;
+}
+
+/* Outline Primary */
+.btn-outline-primary {
+    color: #063b2b;
+    border-color: #063b2b;
+}
+
+.btn-outline-primary:hover {
+    background-color: #063b2b;
+    color: #fff;
+}
+
+/* Outline Secondary */
+.btn-outline-secondary {
+    color: #7da900;
+    border-color: #a8ed00;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #a8ed00;
+    color: #173b20;
+}
