@@ -204,9 +204,8 @@
 
         @endforelse
 
-        {{-- PAGINATION --}}
-        <div class="mt-4">
-            {{ $expenses->links() }}
+        <div class="mt-3">
+            {{ $expenses->links('pagination::bootstrap-5') }}
         </div>
 
     </div>
